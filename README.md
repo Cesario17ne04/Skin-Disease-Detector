@@ -1,49 +1,138 @@
-<<<<<<< HEAD
-# skin_detector
+# AI-Based Offline Skin Disease Detector
 
-A new Flutter project.
+An AI-powered mobile application designed to support the identification of common childhood skin diseases through image analysis. The system is being developed to operate offline, making it suitable for environments with limited internet connectivity.
 
-## Getting Started
+## Project Overview
 
-This project is a starting point for a Flutter application.
+The project focuses on designing and implementing an offline skin disease detection system using deep learning and mobile application technologies.
 
-A few resources to get you started if this is your first Flutter project:
+The intended system will classify five common childhood skin diseases:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. Chickenpox
+2. Eczema
+3. Impetigo
+4. Scabies
+5. Tinea (Ringworm)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# Skin-Disease-Detector
-Final year project: an offline AI-based Android app to support early detection of common childhood skin diseases in rural Malawi.
-# AI-Based Offline Childhood Skin Disease Detector
+The application is being developed using Flutter, while MobileNetV2 is being investigated as the deep learning architecture for image classification.
 
-Final year project at LUANAR (Natural Resources College), Malawi.
+## Project Objectives
 
-## Aim
-To develop a mobile app that helps detect common childhood skin
-diseases early, working fully offline for use in rural areas.
+- Develop an AI-based model for classifying common childhood skin diseases.
+- Collect and prepare labelled skin disease image datasets.
+- Train and evaluate a CNN-based image classification model.
+- Develop a user-friendly Flutter mobile application.
+- Integrate the trained model using TensorFlow Lite.
+- Enable offline image classification without requiring continuous internet connectivity.
 
-## Diseases covered
-- Scabies
-- Ringworm (tinea)
-- Eczema
-- Impetigo
-- Chickenpox
+## Technologies Used
 
-## Tools
-- Python, TensorFlow and Keras (model training)
-- OpenCV (image preprocessing)
-- TensorFlow Lite (on-device model)
-- Flutter (Android app)
+| Technology | Purpose |
+|---|---|
+| Python | Machine learning and data preparation |
+| TensorFlow/Keras | Deep learning model development |
+| MobileNetV2 | Image classification |
+| Pandas | Dataset management |
+| NumPy | Numerical processing |
+| Scikit-learn | Dataset splitting and evaluation |
+| Google Colab | Model training |
+| Flutter | Mobile application development |
+| Dart | Application programming |
+| TensorFlow Lite | Planned offline model deployment |
+| SQLite | Planned local data storage |
 
-## Status
-In development.
+## Dataset Information
+
+The current preliminary three-class experiment uses:
+
+| Disease | Dataset Source |
+|---|---|
+| Eczema | PASSION |
+| Scabies | PASSION |
+| Tinea Corporis | SkinDisNet |
+
+Current dataset size: **1,925 images**
+
+The final project targets five disease categories. Additional chickenpox and impetigo data collection and verification are ongoing.
+
+## Preliminary Model Results
+
+A preliminary three-class MobileNetV2 experiment achieved:
+
+- Test accuracy: **80.6%**
+- Correct predictions: 220
+- Incorrect predictions: 53
+- Test images: 273
+
+The model is still under development. These results are preliminary and do not represent the final five-class system.
+
+## Mobile Application
+
+The Flutter application prototype currently includes:
+
+- Application interface and icon.
+- Skin image selection functionality.
+- Preliminary result display interface.
+
+Actual model-based predictions, TensorFlow Lite integration and SQLite storage are still under development.
+
+## Project Structure
+
+The project contains the mobile application and supporting machine learning and dataset preparation work.
+
+The exact folder structure may change as development continues.
+
+## Installation and Setup
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Python
+- Git
+- Android Studio or Visual Studio Code
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/Cesario17ne04/Skin-Disease-Detector.git
+```
+
+### Open the Project
+
+```bash
+cd Skin-Disease-Detector
+```
+
+### Install Flutter Dependencies
+
+```bash
+flutter pub get
+```
+
+### Run the Application
+
+```bash
+flutter run
+```
+
+## Research Context
+
+This project is an academic research project undertaken as part of the Bachelor of Applied Computer Sciences programme at the Lilongwe University of Agriculture and Natural Resources (LUANAR).
+
+**Research Case Study:** Kabudula Community Hospital, Lilongwe District, Malawi.
 
 ## Disclaimer
-This app is a decision support tool only. It does not replace
-diagnosis by a qualified health worker.
->>>>>>> ff1dd77495a4f6163f896c51210b7b6b14d94313
+
+This application is being developed as a research prototype. Its predictions are not a substitute for professional medical diagnosis or clinical assessment.
+
+## Author
+
+**Nicklaus Cesario**
+
+Bachelor of Applied Computer Sciences  
+Lilongwe University of Agriculture and Natural Resources (LUANAR)
+
+## Project Status
+
+**In Development**
